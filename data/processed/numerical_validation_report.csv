@@ -1,0 +1,11 @@
+Column,Status,Invalid_Records
+rating,Passed,0
+popularity_score,Passed,0
+rain_probability_pct,Passed,0
+reliability_score,Passed,0
+average_budget_inr,Passed,0
+price_per_night_inr,Passed,0
+entry_fee_inr,Passed,0
+distance_km,Passed,0
+travel_time_hours,Passed,0
+temperature_c,Passed,0

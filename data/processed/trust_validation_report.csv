@@ -1,0 +1,7 @@
+Trust_Check,Result
+Dataset Loaded,Passed
+Model Loaded,Passed
+No Duplicate Rows,Passed
+Prediction Generated,Passed
+All Scores Within 0-100,Passed
+No Missing Predictions,Passed

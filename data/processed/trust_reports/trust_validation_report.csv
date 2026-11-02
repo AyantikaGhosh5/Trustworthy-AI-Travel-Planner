@@ -1,0 +1,14 @@
+dataset,check,status,details
+features,Required column: destination_id,PASS,Column exists
+features,Required column: state,PASS,Column exists
+features,Required column: district,PASS,Column exists
+features,Required column: category,PASS,Column exists
+features,Required column: rating,PASS,Column exists
+recommendations,Required column: destination_id,PASS,Column exists
+recommendations,Required column: predicted_suitability_score,PASS,Column exists
+features,Exact duplicate records,PASS,0 exact duplicate rows found
+recommendations,Exact duplicate records,PASS,0 exact duplicate rows found
+features,Missing destination IDs,PASS,0 records have missing destination IDs
+recommendations,Missing destination IDs,PASS,0 records have missing destination IDs
+recommendations,Recommendation scores between 0 and 100,PASS,0 invalid scores out of 6276 records
+recommendations,Destination coverage,PASS,0 recommendation destination IDs were not found in the feature dataset

@@ -1,0 +1,49 @@
+{
+    "model": "RandomForestRegressor",
+    "target": "suitability_score",
+    "target_type": "heuristic",
+    "weights": {
+        "rating": 0.25,
+        "popularity": 0.2,
+        "weather": 0.2,
+        "hotel_affordability": 0.15,
+        "transport_affordability": 0.1,
+        "reliability": 0.1
+    },
+    "split_method": "GroupShuffleSplit by destination_id",
+    "random_state": 42,
+    "feature_columns": [
+        "average_budget_inr",
+        "popularity_score",
+        "rating",
+        "entry_fee_inr",
+        "duration_hours",
+        "price_per_night_inr",
+        "rating_hotel",
+        "distance_km",
+        "travel_time_hours",
+        "cost_inr",
+        "reliability_score",
+        "month",
+        "temperature_c",
+        "rain_probability_pct",
+        "weather_score",
+        "rain_risk_score",
+        "hotel_price_log",
+        "transport_cost_log",
+        "entry_fee_log",
+        "state",
+        "district",
+        "best_month",
+        "category",
+        "crowd_level",
+        "mode",
+        "traffic",
+        "condition"
+    ],
+    "metrics": {
+        "MAE": 0.9716025431902252,
+        "RMSE": 1.2434791111229486,
+        "R2": 0.9375603907371203
+    }
+}

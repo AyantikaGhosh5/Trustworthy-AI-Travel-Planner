@@ -1,0 +1,7 @@
+Day,Destination_ID,State,District,Category,Destination_Duration_Hours,Start_Time,End_Time,Suitability_Score,Average_Budget_INR
+1,DST_WB07,West Bengal,Murshidabad,Heritage,3.6,09:00 AM,12:36 PM,72.98,3848
+1,DST_WB09,West Bengal,Purba Medinipur,Beach,3.7,12:36 PM,04:18 PM,70.85,6227
+2,DST_WB06,West Bengal,Birbhum,Culture/Heritage,3.4,09:00 AM,12:24 PM,69.68,4251
+2,DST_WB01,West Bengal,Kolkata,City/Culture,4.1,12:24 PM,04:30 PM,65.79,3117
+3,DST_WB04,West Bengal,Purba Medinipur,Beach,3.6,09:00 AM,12:36 PM,64.86,3264
+3,DST_WB05,West Bengal,Kalimpong,Hill Station,3.2,12:36 PM,03:48 PM,64.84,3862

@@ -1,0 +1,13 @@
+Parameter,Value
+Travelers,2
+Travel_Days,3
+Hotel_Nights,2
+Rooms_Required,1
+Hotel_Rate_Per_Night_INR,2120.0
+Hotel_Price_Source,Dataset median hotel price
+Transport_Price_Source,Sum of available dataset transport estimates
+Missing_Entry_Fee_Records,0
+Subtotal_INR,13425.0
+Contingency_Percentage,10
+Total_Estimated_Cost_INR,14767.5
+Estimated_Cost_Per_Person_INR,7383.75

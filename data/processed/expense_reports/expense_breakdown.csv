@@ -1,0 +1,7 @@
+Expense_Category,Estimated_Amount_INR,Calculation_Basis,Data_Status
+Hotel,4240.0,1 rooms x 2120.00 INR x number of nights,Median rate of selected destinations
+Transport,4625.0,Sum of available destination transport estimates,Missing destination costs estimated using the itinerary median
+Entry Fees,360.0,Known entry fees x number of travelers,All destination entry fees available
+Food,3000.0,Travelers x days x food cost per person per day,Based on user-provided estimate
+Miscellaneous,1800.0,Travelers x days x miscellaneous cost per person per day,Based on user-provided estimate
+Contingency,1402.5,Configured percentage of base expenses,Calculated estimate

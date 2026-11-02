@@ -1,0 +1,61 @@
+{
+    "model_name": "RandomForestRegressor",
+    "project": "Trustworthy AI Travel Planner",
+    "model_version": "2.0",
+    "created_at": "2026-11-02T23:02:14.868830",
+    "dataset": {
+        "source": "All_India_Travel_Dataset_Merged.xlsx",
+        "processed_file": "destination_features.csv",
+        "training_rows": 5016,
+        "testing_rows": 1260,
+        "training_destinations": 418,
+        "testing_destinations": 105
+    },
+    "model_parameters": {
+        "n_estimators": 300,
+        "max_depth": 15,
+        "min_samples_leaf": 2,
+        "random_state": 42
+    },
+    "features": {
+        "numeric": [
+            "average_budget_inr",
+            "popularity_score",
+            "rating",
+            "entry_fee_inr",
+            "duration_hours",
+            "price_per_night_inr",
+            "rating_hotel",
+            "distance_km",
+            "travel_time_hours",
+            "cost_inr",
+            "reliability_score",
+            "month",
+            "temperature_c",
+            "rain_probability_pct",
+            "weather_score",
+            "rain_risk_score",
+            "hotel_price_log",
+            "transport_cost_log",
+            "entry_fee_log"
+        ],
+        "categorical": [
+            "state",
+            "district",
+            "best_month",
+            "category",
+            "crowd_level",
+            "mode",
+            "traffic",
+            "condition"
+        ],
+        "total_features": 27
+    },
+    "evaluation": {
+        "MAE": 0.9716025431902252,
+        "RMSE": 1.2434791111229486,
+        "R2": 0.9375603907371203
+    },
+    "target": "suitability_score",
+    "methodology_note": "The model learns to approximate a manually defined suitability scoring formula. It does not learn actual tourist preferences from real user feedback."
+}

@@ -1,0 +1,460 @@
+feature,feature_value,shap_value,impact,absolute_impact
+numeric__popularity_score,95.0,4.366006714542523,Increases recommendation score,4.366006714542523
+numeric__price_per_night_inr,6500.0,-1.157182787938416,Decreases recommendation score,1.157182787938416
+numeric__hotel_price_log,8.77971129020447,-1.1291464430985745,Decreases recommendation score,1.1291464430985745
+numeric__rating,4.5,0.5268753756866338,Increases recommendation score,0.5268753756866338
+numeric__travel_time_hours,0.17,0.34556590685672073,Increases recommendation score,0.34556590685672073
+numeric__transport_cost_log,3.4339872044851463,0.2974710690139219,Increases recommendation score,0.2974710690139219
+numeric__cost_inr,30.0,0.28280668159684913,Increases recommendation score,0.28280668159684913
+categorical__traffic_Medium,0.0,0.27117969194868224,Increases recommendation score,0.27117969194868224
+categorical__crowd_level_Low,0.0,0.239536409788892,Increases recommendation score,0.239536409788892
+numeric__distance_km,2.0,0.13774763195054734,Increases recommendation score,0.13774763195054734
+numeric__duration_hours,2.5,0.038339829317259766,Increases recommendation score,0.038339829317259766
+numeric__rating_hotel,4.3,0.033239777088550734,Increases recommendation score,0.033239777088550734
+categorical__category_Historical,1.0,0.021855282360674612,Increases recommendation score,0.021855282360674612
+numeric__reliability_score,1.0,0.01713281958220002,Increases recommendation score,0.01713281958220002
+categorical__district_Chandigarh,0.0,0.012100535190196134,Increases recommendation score,0.012100535190196134
+categorical__state_Chandigarh,0.0,0.011988439426319254,Increases recommendation score,0.011988439426319254
+categorical__traffic_High,1.0,0.011696763380144873,Increases recommendation score,0.011696763380144873
+categorical__mode_Metro/Car,0.0,-0.009858771915493057,Decreases recommendation score,0.009858771915493057
+numeric__weather_score,0.92,0.009229160191957155,Increases recommendation score,0.009229160191957155
+categorical__traffic_Low,0.0,0.007932202437291612,Increases recommendation score,0.007932202437291612
+categorical__state_Delhi (NCT),0.0,-0.007817768444658096,Decreases recommendation score,0.007817768444658096
+numeric__entry_fee_log,3.9318256327243257,-0.007275341327380742,Decreases recommendation score,0.007275341327380742
+numeric__rain_risk_score,0.1,0.00571895830502556,Increases recommendation score,0.00571895830502556
+numeric__rain_probability_pct,10.0,0.005678317985830078,Increases recommendation score,0.005678317985830078
+numeric__average_budget_inr,4500.0,0.005311850384141727,Increases recommendation score,0.005311850384141727
+categorical__category_Shopping,0.0,0.004383234124986473,Increases recommendation score,0.004383234124986473
+numeric__entry_fee_inr,50.0,-0.0042761098452751955,Decreases recommendation score,0.0042761098452751955
+numeric__temperature_c,26.0,0.0037451786312844636,Increases recommendation score,0.0037451786312844636
+categorical__best_month_May-Sep,0.0,0.0033993494331227485,Increases recommendation score,0.0033993494331227485
+categorical__best_month_Nov-Apr,1.0,0.0031703650314140797,Increases recommendation score,0.0031703650314140797
+categorical__state_Dadra and Nagar Haveli and Daman and Diu,0.0,-0.0029171326439795995,Decreases recommendation score,0.0029171326439795995
+categorical__district_South Andaman,1.0,0.002883985740784333,Increases recommendation score,0.002883985740784333
+categorical__best_month_Oct-Apr,0.0,-0.002613229508125857,Decreases recommendation score,0.002613229508125857
+categorical__state_Ladakh,0.0,0.00233372412495056,Increases recommendation score,0.00233372412495056
+categorical__crowd_level_Medium,0.0,-0.0021847240243578923,Decreases recommendation score,0.0021847240243578923
+categorical__mode_Ferry,0.0,-0.0021146399667411027,Decreases recommendation score,0.0021146399667411027
+categorical__district_Dadra and Nagar Haveli,0.0,-0.0020702857959714635,Decreases recommendation score,0.0020702857959714635
+categorical__category_Religious,0.0,-0.002059622581123027,Decreases recommendation score,0.002059622581123027
+categorical__mode_Car/Taxi,1.0,0.0020408101852653552,Increases recommendation score,0.0020408101852653552
+categorical__district_Leh,0.0,0.002006774334969876,Increases recommendation score,0.002006774334969876
+categorical__category_Culture,0.0,0.001953685567415772,Increases recommendation score,0.001953685567415772
+categorical__state_Andhra Pradesh,0.0,-0.0018453998773804506,Decreases recommendation score,0.0018453998773804506
+categorical__category_Beach,0.0,-0.0017336013289688318,Decreases recommendation score,0.0017336013289688318
+categorical__mode_Boat,0.0,0.001696849811843958,Increases recommendation score,0.001696849811843958
+categorical__crowd_level_High,1.0,0.0016703610080060364,Increases recommendation score,0.0016703610080060364
+categorical__category_Wildlife,0.0,-0.0015219355185263931,Decreases recommendation score,0.0015219355185263931
+categorical__district_Puducherry,0.0,0.0013572569868035545,Increases recommendation score,0.0013572569868035545
+categorical__best_month_Nov-Feb,0.0,-0.001322694551251236,Decreases recommendation score,0.001322694551251236
+categorical__condition_Mostly Clear,1.0,0.0012710602793034951,Increases recommendation score,0.0012710602793034951
+categorical__category_Culture/Nature,0.0,0.0012254000402664616,Increases recommendation score,0.0012254000402664616
+categorical__state_Maharashtra,0.0,-0.0012162714417760776,Decreases recommendation score,0.0012162714417760776
+categorical__condition_Rainy/Monsoon,0.0,0.0011778968756302327,Increases recommendation score,0.0011778968756302327
+categorical__district_Jaisalmer,0.0,-0.0011745122776170508,Decreases recommendation score,0.0011745122776170508
+categorical__state_Andaman and Nicobar Islands,1.0,0.001123655814600925,Increases recommendation score,0.001123655814600925
+categorical__district_Chandrapur,0.0,-0.0010738355522753981,Decreases recommendation score,0.0010738355522753981
+categorical__district_Lakshadweep,0.0,0.000989083813414534,Increases recommendation score,0.000989083813414534
+categorical__crowd_level_59,0.0,0.0009874248535061598,Increases recommendation score,0.0009874248535061598
+categorical__best_month_Oct-Jun,0.0,-0.0009708944496500012,Decreases recommendation score,0.0009708944496500012
+categorical__district_South East Delhi,0.0,-0.0008955962037919449,Decreases recommendation score,0.0008955962037919449
+numeric__month,2.0,0.0008703317813080305,Increases recommendation score,0.0008703317813080305
+categorical__category_Desert/Heritage,0.0,-0.0008550499951871782,Decreases recommendation score,0.0008550499951871782
+categorical__district_Tiruchirappalli,0.0,0.0007718910416924077,Increases recommendation score,0.0007718910416924077
+categorical__category_Nature,0.0,0.00077102473639679,Increases recommendation score,0.00077102473639679
+categorical__crowd_level_53,0.0,-0.0007579740207036133,Decreases recommendation score,0.0007579740207036133
+categorical__district_Dakshina Kannada,0.0,-0.0007567674748528458,Decreases recommendation score,0.0007567674748528458
+categorical__crowd_level_72,0.0,-0.000740026818499008,Decreases recommendation score,0.000740026818499008
+categorical__mode_Walk,0.0,-0.000704348878178157,Decreases recommendation score,0.000704348878178157
+categorical__mode_Ferry+Boat,0.0,0.0007000098288947394,Increases recommendation score,0.0007000098288947394
+categorical__district_Central Delhi,0.0,-0.0006823060348625854,Decreases recommendation score,0.0006823060348625854
+categorical__district_Sri Potti Sriramulu Nellore,0.0,-0.0006699862040408824,Decreases recommendation score,0.0006699862040408824
+categorical__best_month_Oct-Feb,0.0,0.0006679528323184027,Increases recommendation score,0.0006679528323184027
+categorical__district_Daman,0.0,-0.0006042603203932952,Decreases recommendation score,0.0006042603203932952
+categorical__category_Heritage/Spiritual,0.0,0.0005939161243420003,Increases recommendation score,0.0005939161243420003
+categorical__district_Kodagu,0.0,0.0005699373288796621,Increases recommendation score,0.0005699373288796621
+categorical__district_Khammam,0.0,-0.0005361931909652125,Decreases recommendation score,0.0005361931909652125
+categorical__state_Jharkhand,0.0,-0.0004989993540557316,Decreases recommendation score,0.0004989993540557316
+categorical__category_Hill Station,0.0,-0.0004868136873674086,Decreases recommendation score,0.0004868136873674086
+categorical__mode_Bus,0.0,0.00045445627273559035,Increases recommendation score,0.00045445627273559035
+categorical__category_Heritage,0.0,-0.00042092949187217944,Decreases recommendation score,0.00042092949187217944
+categorical__district_Anakapalli,0.0,0.0004034705407280926,Increases recommendation score,0.0004034705407280926
+categorical__state_Lakshadweep,0.0,0.00039978878056296256,Increases recommendation score,0.00039978878056296256
+categorical__crowd_level_80,0.0,0.000382731722396698,Increases recommendation score,0.000382731722396698
+categorical__state_Tamil Nadu,0.0,0.00038259350820299794,Increases recommendation score,0.00038259350820299794
+categorical__district_Sivasagar,0.0,0.0003769021196302606,Increases recommendation score,0.0003769021196302606
+categorical__mode_Car/Taxi (permit),0.0,-0.00037493763005212895,Decreases recommendation score,0.00037493763005212895
+categorical__state_Karnataka,0.0,0.0003632890173869652,Increases recommendation score,0.0003632890173869652
+categorical__state_Madhya Pradesh,0.0,0.0003565731105723481,Increases recommendation score,0.0003565731105723481
+categorical__category_Temple/Culture,0.0,-0.00033947615703151324,Decreases recommendation score,0.00033947615703151324
+categorical__category_Adventure,0.0,-0.00031072306837402855,Decreases recommendation score,0.00031072306837402855
+categorical__state_Puducherry,0.0,0.0003006527937547192,Increases recommendation score,0.0003006527937547192
+categorical__mode_Flight+Local,0.0,-0.0003001346043860001,Decreases recommendation score,0.0003001346043860001
+categorical__crowd_level_69,0.0,-0.0002998167030044401,Decreases recommendation score,0.0002998167030044401
+categorical__crowd_level_73,0.0,-0.0002699501414807758,Decreases recommendation score,0.0002699501414807758
+categorical__category_Nature/Wildlife,0.0,-0.0002555304541123901,Decreases recommendation score,0.0002555304541123901
+categorical__state_Odisha,0.0,-0.00022776153158834581,Decreases recommendation score,0.00022776153158834581
+categorical__condition_Rainy,0.0,0.00022577998190591615,Increases recommendation score,0.00022577998190591615
+categorical__best_month_Oct-May,0.0,0.0002205686467644925,Increases recommendation score,0.0002205686467644925
+categorical__mode_Ferry+Car,0.0,0.0002181891398459104,Increases recommendation score,0.0002181891398459104
+categorical__mode_Shared Taxi,0.0,0.00021699680058953708,Increases recommendation score,0.00021699680058953708
+categorical__district_Tawang,0.0,0.00021372054082155175,Increases recommendation score,0.00021372054082155175
+categorical__district_Garhwa,0.0,-0.00020388112313239653,Decreases recommendation score,0.00020388112313239653
+categorical__district_Bapatla,0.0,-0.00019833889736151127,Decreases recommendation score,0.00019833889736151127
+categorical__state_Arunachal Pradesh,0.0,0.00019686315740300434,Increases recommendation score,0.00019686315740300434
+categorical__district_Tirunelveli,0.0,-0.00018808484838661322,Decreases recommendation score,0.00018808484838661322
+categorical__district_New Delhi,0.0,-0.00018062990634888732,Decreases recommendation score,0.00018062990634888732
+categorical__district_Thanjavur,0.0,-0.00018006007259613473,Decreases recommendation score,0.00018006007259613473
+categorical__district_Kargil,0.0,0.0001743642308260357,Increases recommendation score,0.0001743642308260357
+categorical__crowd_level_61,0.0,-0.00017346610240653805,Decreases recommendation score,0.00017346610240653805
+categorical__district_North and Middle Andaman,0.0,-0.00017048016870400731,Decreases recommendation score,0.00017048016870400731
+categorical__district_Pakur,0.0,-0.00016981154691632448,Decreases recommendation score,0.00016981154691632448
+categorical__state_Telangana,0.0,-0.00016833704111269066,Decreases recommendation score,0.00016833704111269066
+categorical__condition_Partly Cloudy,0.0,0.000166347082665402,Increases recommendation score,0.000166347082665402
+"categorical__best_month_Mar-Jun, Oct-Nov",0.0,0.00015607409997815834,Increases recommendation score,0.00015607409997815834
+categorical__crowd_level_46,0.0,-0.0001540140687715141,Decreases recommendation score,0.0001540140687715141
+categorical__state_Rajasthan,0.0,-0.0001495545124401128,Decreases recommendation score,0.0001495545124401128
+categorical__district_Sawai Madhopur,0.0,-0.0001450543844784102,Decreases recommendation score,0.0001450543844784102
+categorical__state_Kerala,0.0,-0.0001446103679922076,Decreases recommendation score,0.0001446103679922076
+categorical__crowd_level_32,0.0,0.00014360371654489806,Increases recommendation score,0.00014360371654489806
+categorical__crowd_level_50,0.0,-0.00013737374249854517,Decreases recommendation score,0.00013737374249854517
+"categorical__district_Panchkula (Haryana, day-trip)",0.0,0.00013608671696344556,Increases recommendation score,0.00013608671696344556
+categorical__district_Prakasam,0.0,0.00013535088366282334,Increases recommendation score,0.00013535088366282334
+categorical__district_Mumbai City,0.0,-0.00013494806790344916,Decreases recommendation score,0.00013494806790344916
+categorical__crowd_level_67,0.0,0.00012485782701033774,Increases recommendation score,0.00012485782701033774
+categorical__district_Mancherial,0.0,0.0001241313990087531,Increases recommendation score,0.0001241313990087531
+categorical__district_Nizamabad,0.0,-0.00012183253616042374,Decreases recommendation score,0.00012183253616042374
+categorical__district_Chennai,0.0,0.00012133707781534443,Increases recommendation score,0.00012133707781534443
+categorical__district_Narmada,0.0,-0.0001211954820088329,Decreases recommendation score,0.0001211954820088329
+categorical__district_Jayashankar Bhupalpally,0.0,0.00011937525128810906,Increases recommendation score,0.00011937525128810906
+categorical__district_Jalpaiguri,0.0,-0.00011799840439128217,Decreases recommendation score,0.00011799840439128217
+categorical__category_Monument/Nature,0.0,-0.00011751183824786837,Decreases recommendation score,0.00011751183824786837
+categorical__district_Chittoor,0.0,-0.00011230278826516456,Decreases recommendation score,0.00011230278826516456
+categorical__crowd_level_71,0.0,-0.00011131157608785371,Decreases recommendation score,0.00011131157608785371
+categorical__district_Imphal West,0.0,-0.00010786537165192352,Decreases recommendation score,0.00010786537165192352
+categorical__crowd_level_70,0.0,0.00010685233630586854,Increases recommendation score,0.00010685233630586854
+categorical__state_Mizoram,0.0,-0.00010584521698967913,Decreases recommendation score,0.00010584521698967913
+categorical__category_City/Coast/Food,0.0,0.00010278976324999209,Increases recommendation score,0.00010278976324999209
+categorical__crowd_level_56,0.0,-0.00010232180757141932,Decreases recommendation score,0.00010232180757141932
+categorical__district_Udaipur,0.0,0.00010147851417554698,Increases recommendation score,0.00010147851417554698
+categorical__state_Manipur,0.0,0.00010073262175916555,Increases recommendation score,0.00010073262175916555
+categorical__district_Lunglei,0.0,-9.599097921914968e-05,Decreases recommendation score,9.599097921914968e-05
+categorical__district_Hassan,0.0,-9.433204501492937e-05,Decreases recommendation score,9.433204501492937e-05
+categorical__category_Wildlife/Nature,0.0,9.247736500466209e-05,Increases recommendation score,9.247736500466209e-05
+categorical__district_West Singhbhum,0.0,-9.217361545999559e-05,Decreases recommendation score,9.217361545999559e-05
+categorical__state_Sikkim,0.0,-9.039543375952993e-05,Decreases recommendation score,9.039543375952993e-05
+categorical__district_NTR,0.0,-8.715206958808091e-05,Decreases recommendation score,8.715206958808091e-05
+categorical__district_Medchal–Malkajgiri,0.0,-8.551123776600589e-05,Decreases recommendation score,8.551123776600589e-05
+categorical__district_East Khasi Hills,0.0,8.245645997389908e-05,Increases recommendation score,8.245645997389908e-05
+categorical__district_Bokaro,0.0,-8.197627246500335e-05,Decreases recommendation score,8.197627246500335e-05
+categorical__district_Kutch,0.0,8.168741533606259e-05,Increases recommendation score,8.168741533606259e-05
+categorical__district_Gangtok,0.0,-8.041280106130532e-05,Decreases recommendation score,8.041280106130532e-05
+categorical__district_Ramanagara,0.0,-7.621270863430939e-05,Decreases recommendation score,7.621270863430939e-05
+categorical__crowd_level_47,0.0,-7.590897684529116e-05,Decreases recommendation score,7.590897684529116e-05
+categorical__district_Diu,0.0,7.575606473467533e-05,Increases recommendation score,7.575606473467533e-05
+categorical__state_Meghalaya,0.0,-7.537058833583904e-05,Decreases recommendation score,7.537058833583904e-05
+categorical__crowd_level_58,0.0,7.326003131436386e-05,Increases recommendation score,7.326003131436386e-05
+categorical__district_Jabalpur,0.0,7.182402929711346e-05,Increases recommendation score,7.182402929711346e-05
+categorical__state_Chhattisgarh,0.0,-6.900609610760951e-05,Decreases recommendation score,6.900609610760951e-05
+categorical__district_Tiruvarur,0.0,6.860019163740968e-05,Increases recommendation score,6.860019163740968e-05
+categorical__crowd_level_42,0.0,6.710063084638203e-05,Increases recommendation score,6.710063084638203e-05
+categorical__category_Art/Heritage,0.0,-6.707324519769617e-05,Decreases recommendation score,6.707324519769617e-05
+categorical__district_Vellore,0.0,6.556449445052268e-05,Increases recommendation score,6.556449445052268e-05
+categorical__district_Gadag,0.0,6.508471001631564e-05,Increases recommendation score,6.508471001631564e-05
+categorical__category_Food/City,0.0,6.43018290188385e-05,Increases recommendation score,6.43018290188385e-05
+categorical__district_Tinsukia,0.0,-6.389417700778137e-05,Decreases recommendation score,6.389417700778137e-05
+categorical__category_Nature/Hot Spring,0.0,-6.372289761103874e-05,Decreases recommendation score,6.372289761103874e-05
+categorical__category_Nature/Geology,0.0,6.327287642703664e-05,Increases recommendation score,6.327287642703664e-05
+categorical__crowd_level_48,0.0,-6.257103249385137e-05,Decreases recommendation score,6.257103249385137e-05
+categorical__category_Food/Leisure,0.0,6.180215177831611e-05,Increases recommendation score,6.180215177831611e-05
+categorical__district_Nashik,0.0,6.131118181639454e-05,Increases recommendation score,6.131118181639454e-05
+categorical__crowd_level_77,0.0,-6.069599484849065e-05,Decreases recommendation score,6.069599484849065e-05
+categorical__category_Lake/Nature,0.0,6.020065844154421e-05,Increases recommendation score,6.020065844154421e-05
+categorical__crowd_level_65,0.0,5.917988005964288e-05,Increases recommendation score,5.917988005964288e-05
+categorical__district_Ganjam,0.0,-5.860618143146648e-05,Decreases recommendation score,5.860618143146648e-05
+categorical__district_East Delhi,0.0,-5.838418531934283e-05,Decreases recommendation score,5.838418531934283e-05
+categorical__mode_Ship,0.0,5.650405454745364e-05,Increases recommendation score,5.650405454745364e-05
+categorical__district_Thoothukudi,0.0,5.515676577162358e-05,Increases recommendation score,5.515676577162358e-05
+categorical__state_Goa,0.0,5.501662151030152e-05,Increases recommendation score,5.501662151030152e-05
+categorical__category_Nature/Waterfalls,0.0,5.252211170078024e-05,Increases recommendation score,5.252211170078024e-05
+categorical__district_Chikkamagaluru,0.0,5.152812842101517e-05,Increases recommendation score,5.152812842101517e-05
+categorical__district_Ri-Bhoi,0.0,5.090572131813332e-05,Increases recommendation score,5.090572131813332e-05
+categorical__district_Karur,0.0,-4.677590853050361e-05,Decreases recommendation score,4.677590853050361e-05
+categorical__district_Sambalpur,0.0,-4.649478023105864e-05,Decreases recommendation score,4.649478023105864e-05
+categorical__district_Pune,0.0,4.5421505163310296e-05,Increases recommendation score,4.5421505163310296e-05
+categorical__district_South Delhi,0.0,4.5075652269823356e-05,Increases recommendation score,4.5075652269823356e-05
+categorical__district_Buldhana,0.0,4.4512292485687325e-05,Increases recommendation score,4.4512292485687325e-05
+categorical__district_Bastar,0.0,-4.419236517270546e-05,Decreases recommendation score,4.419236517270546e-05
+categorical__district_Champhai,0.0,-4.393996382716795e-05,Decreases recommendation score,4.393996382716795e-05
+categorical__district_Rangareddy,0.0,-4.3350308746717235e-05,Decreases recommendation score,4.3350308746717235e-05
+categorical__district_Erode,0.0,4.2880574765296104e-05,Increases recommendation score,4.2880574765296104e-05
+categorical__district_Palakkad,0.0,4.27750270527175e-05,Increases recommendation score,4.27750270527175e-05
+categorical__category_Desert/Nature,0.0,4.20104727543924e-05,Increases recommendation score,4.20104727543924e-05
+categorical__best_month_Oct-Mar,0.0,-4.089303119137772e-05,Decreases recommendation score,4.089303119137772e-05
+categorical__category_Heritage/Nature,0.0,-4.072066949765284e-05,Decreases recommendation score,4.072066949765284e-05
+categorical__district_Imphal East,0.0,4.05328414111364e-05,Increases recommendation score,4.05328414111364e-05
+categorical__category_City/Culture,0.0,-4.007558310822372e-05,Decreases recommendation score,4.007558310822372e-05
+categorical__district_Cuddalore,0.0,-3.991617464342163e-05,Decreases recommendation score,3.991617464342163e-05
+categorical__category_Waterfall/Nature,0.0,-3.9643260485290753e-05,Decreases recommendation score,3.9643260485290753e-05
+categorical__district_Koderma,0.0,3.938887268222771e-05,Increases recommendation score,3.938887268222771e-05
+categorical__district_South Garo Hills,0.0,-3.925295821901138e-05,Decreases recommendation score,3.925295821901138e-05
+categorical__district_Deoghar,0.0,3.845655398475552e-05,Increases recommendation score,3.845655398475552e-05
+categorical__district_Patan,0.0,3.798026795534482e-05,Increases recommendation score,3.798026795534482e-05
+categorical__district_Raipur,0.0,3.718260170317637e-05,Increases recommendation score,3.718260170317637e-05
+categorical__category_Spiritual/Heritage,0.0,3.717655002310332e-05,Increases recommendation score,3.717655002310332e-05
+categorical__district_Kolkata,0.0,-3.6570053588214626e-05,Decreases recommendation score,3.6570053588214626e-05
+categorical__district_Dausa,0.0,3.648170784814782e-05,Increases recommendation score,3.648170784814782e-05
+categorical__district_Siddipet,0.0,-3.604967742036353e-05,Decreases recommendation score,3.604967742036353e-05
+categorical__district_North Goa,0.0,3.574563160901009e-05,Increases recommendation score,3.574563160901009e-05
+categorical__category_Lakes/Heritage,0.0,3.519132972198624e-05,Increases recommendation score,3.519132972198624e-05
+categorical__category_Spiritual/Tribal Culture,0.0,-3.5169416387864186e-05,Decreases recommendation score,3.5169416387864186e-05
+categorical__district_Mahbubnagar,0.0,3.377649782081103e-05,Increases recommendation score,3.377649782081103e-05
+categorical__district_Baksa,0.0,-3.2522200634355746e-05,Decreases recommendation score,3.2522200634355746e-05
+categorical__district_Ramgarh,0.0,3.196493967578846e-05,Increases recommendation score,3.196493967578846e-05
+categorical__crowd_level_43,0.0,3.1772208820376626e-05,Increases recommendation score,3.1772208820376626e-05
+categorical__category_Hill Station/Culture,0.0,3.1629848514518784e-05,Increases recommendation score,3.1629848514518784e-05
+categorical__district_Palamu,0.0,-3.1148946605210314e-05,Decreases recommendation score,3.1148946605210314e-05
+categorical__district_Jhunjhunu,0.0,-3.037382365027943e-05,Decreases recommendation score,3.037382365027943e-05
+categorical__mode_Car,0.0,2.9869101533184605e-05,Increases recommendation score,2.9869101533184605e-05
+categorical__district_Raisen,0.0,-2.9689771106127417e-05,Decreases recommendation score,2.9689771106127417e-05
+categorical__district_Kabirdham,0.0,-2.9129483904385236e-05,Decreases recommendation score,2.9129483904385236e-05
+categorical__district_Latehar,0.0,2.863707495682262e-05,Increases recommendation score,2.863707495682262e-05
+categorical__district_Khordha,0.0,-2.8077509010464938e-05,Decreases recommendation score,2.8077509010464938e-05
+categorical__district_Dumka,0.0,2.7945725785348533e-05,Increases recommendation score,2.7945725785348533e-05
+categorical__category_Beach/Spiritual,0.0,-2.7871644162343656e-05,Decreases recommendation score,2.7871644162343656e-05
+categorical__district_Dantewada,0.0,-2.7649720671615794e-05,Decreases recommendation score,2.7649720671615794e-05
+categorical__district_Mandla,0.0,2.66448356269822e-05,Increases recommendation score,2.66448356269822e-05
+categorical__crowd_level_54,0.0,2.5960765027923323e-05,Increases recommendation score,2.5960765027923323e-05
+categorical__district_Mulugu,0.0,-2.547271015272476e-05,Decreases recommendation score,2.547271015272476e-05
+categorical__district_Kancheepuram,0.0,-2.5281137010393364e-05,Decreases recommendation score,2.5281137010393364e-05
+categorical__district_Chamarajanagar,0.0,2.5248241400783816e-05,Increases recommendation score,2.5248241400783816e-05
+categorical__district_Belagavi,0.0,-2.5062118631541312e-05,Decreases recommendation score,2.5062118631541312e-05
+categorical__district_Shi Yomi,0.0,2.5028180758818007e-05,Increases recommendation score,2.5028180758818007e-05
+categorical__district_Puri,0.0,-2.4491122635431158e-05,Decreases recommendation score,2.4491122635431158e-05
+categorical__category_Beach/Fort,0.0,2.4058695870337595e-05,Increases recommendation score,2.4058695870337595e-05
+categorical__district_Salem,0.0,-2.3940364528259233e-05,Decreases recommendation score,2.3940364528259233e-05
+categorical__district_Kurnool,0.0,2.3646795984269515e-05,Increases recommendation score,2.3646795984269515e-05
+categorical__district_Vijayanagara,0.0,-2.360041537971786e-05,Decreases recommendation score,2.360041537971786e-05
+categorical__category_Beach/Culture,0.0,-2.3518554028556153e-05,Decreases recommendation score,2.3518554028556153e-05
+categorical__category_Buddhist/Heritage,0.0,-2.350635687844739e-05,Decreases recommendation score,2.350635687844739e-05
+categorical__district_Yadgir,0.0,2.3464081794639852e-05,Increases recommendation score,2.3464081794639852e-05
+categorical__category_Nature/Tribal Culture,0.0,2.3376643087808565e-05,Increases recommendation score,2.3376643087808565e-05
+categorical__district_Gomati,0.0,2.3240187963774148e-05,Increases recommendation score,2.3240187963774148e-05
+categorical__category_Engineering/Nature,0.0,-2.304620654537069e-05,Decreases recommendation score,2.304620654537069e-05
+categorical__crowd_level_62,0.0,2.2707925130194732e-05,Increases recommendation score,2.2707925130194732e-05
+categorical__category_Nature/Culture,0.0,-2.267816283099905e-05,Decreases recommendation score,2.267816283099905e-05
+categorical__state_Gujarat,0.0,-2.260335631231612e-05,Decreases recommendation score,2.260335631231612e-05
+categorical__district_Jalgaon,0.0,2.2348940425345192e-05,Increases recommendation score,2.2348940425345192e-05
+categorical__crowd_level_84,0.0,-2.207526546327141e-05,Decreases recommendation score,2.207526546327141e-05
+categorical__district_Ranipet,0.0,-2.200215991781254e-05,Decreases recommendation score,2.200215991781254e-05
+categorical__category_Adventure/Nature,0.0,2.18412295182955e-05,Increases recommendation score,2.18412295182955e-05
+categorical__district_Udupi,0.0,2.180071659964841e-05,Increases recommendation score,2.180071659964841e-05
+categorical__district_East Godavari,0.0,-2.177530021863856e-05,Decreases recommendation score,2.177530021863856e-05
+categorical__crowd_level_51,0.0,-2.166032407232489e-05,Decreases recommendation score,2.166032407232489e-05
+categorical__state_West Bengal,0.0,2.1545524850655935e-05,Increases recommendation score,2.1545524850655935e-05
+categorical__district_Theni,0.0,2.081220118056989e-05,Increases recommendation score,2.081220118056989e-05
+categorical__district_Wanaparthy,0.0,-1.9785421497513464e-05,Decreases recommendation score,1.9785421497513464e-05
+categorical__district_Ratnagiri,0.0,1.9342773744939243e-05,Increases recommendation score,1.9342773744939243e-05
+categorical__crowd_level_57,0.0,1.9008549995677404e-05,Increases recommendation score,1.9008549995677404e-05
+categorical__crowd_level_39,0.0,1.866574334953374e-05,Increases recommendation score,1.866574334953374e-05
+categorical__category_Heritage/Handloom,0.0,1.8662352070948233e-05,Increases recommendation score,1.8662352070948233e-05
+categorical__category_Temple/Nature,0.0,-1.851741224016801e-05,Decreases recommendation score,1.851741224016801e-05
+categorical__district_Serchhip,0.0,-1.833443533114492e-05,Decreases recommendation score,1.833443533114492e-05
+categorical__district_Parvathipuram Manyam,0.0,-1.8282027364484213e-05,Decreases recommendation score,1.8282027364484213e-05
+categorical__district_Bilaspur,0.0,1.761056299406343e-05,Increases recommendation score,1.761056299406343e-05
+categorical__district_Vizianagaram,0.0,-1.7601321613215717e-05,Decreases recommendation score,1.7601321613215717e-05
+categorical__district_East Singhbhum,0.0,1.7459806841725217e-05,Increases recommendation score,1.7459806841725217e-05
+categorical__category_Culture/Festival,0.0,-1.7394423386583124e-05,Decreases recommendation score,1.7394423386583124e-05
+categorical__district_Bharatpur,0.0,1.7142772937700023e-05,Increases recommendation score,1.7142772937700023e-05
+categorical__district_Krishnagiri,0.0,-1.7126403051080306e-05,Decreases recommendation score,1.7126403051080306e-05
+categorical__district_Unakoti,0.0,-1.707525659784745e-05,Decreases recommendation score,1.707525659784745e-05
+categorical__district_Shivamogga,0.0,1.6888621209955253e-05,Increases recommendation score,1.6888621209955253e-05
+categorical__district_Gyalshing,0.0,1.6881957167747544e-05,Increases recommendation score,1.6881957167747544e-05
+categorical__district_Indore,0.0,1.674120913679773e-05,Increases recommendation score,1.674120913679773e-05
+categorical__district_Godda,0.0,1.6544308719236948e-05,Increases recommendation score,1.6544308719236948e-05
+categorical__district_Eluru,0.0,-1.6298005756992145e-05,Decreases recommendation score,1.6298005756992145e-05
+categorical__crowd_level_36,0.0,-1.5776061113850562e-05,Decreases recommendation score,1.5776061113850562e-05
+categorical__district_Tengnoupal,0.0,1.55391017232169e-05,Increases recommendation score,1.55391017232169e-05
+categorical__state_Assam,0.0,-1.5343656818004545e-05,Decreases recommendation score,1.5343656818004545e-05
+categorical__category_Heritage/Culture,0.0,-1.5182359256899733e-05,Decreases recommendation score,1.5182359256899733e-05
+categorical__district_Peren,0.0,-1.5151675605175738e-05,Decreases recommendation score,1.5151675605175738e-05
+categorical__district_Gumla,0.0,-1.5055767771623802e-05,Decreases recommendation score,1.5055767771623802e-05
+categorical__district_Mahabubabad,0.0,1.5019358214208079e-05,Increases recommendation score,1.5019358214208079e-05
+categorical__crowd_level_68,0.0,1.4983019930644824e-05,Increases recommendation score,1.4983019930644824e-05
+categorical__district_Mysuru,0.0,1.4841039134767315e-05,Increases recommendation score,1.4841039134767315e-05
+categorical__district_Mangan,0.0,-1.4536104936473164e-05,Decreases recommendation score,1.4536104936473164e-05
+categorical__district_Gariaband,0.0,1.4178884762443782e-05,Increases recommendation score,1.4178884762443782e-05
+categorical__district_Bargarh,0.0,-1.3998283905467397e-05,Decreases recommendation score,1.3998283905467397e-05
+categorical__district_Alappuzha,0.0,1.3685036383544549e-05,Increases recommendation score,1.3685036383544549e-05
+categorical__district_Umaria,0.0,1.3601833407816575e-05,Increases recommendation score,1.3601833407816575e-05
+categorical__district_Devbhumi Dwarka,0.0,1.3281144169527503e-05,Increases recommendation score,1.3281144169527503e-05
+categorical__district_Mayurbhanj,0.0,-1.3030814582866823e-05,Decreases recommendation score,1.3030814582866823e-05
+categorical__state_Nagaland,0.0,1.295777541333517e-05,Increases recommendation score,1.295777541333517e-05
+categorical__district_Viluppuram,0.0,-1.2627721516429695e-05,Decreases recommendation score,1.2627721516429695e-05
+categorical__district_Papum Pare,0.0,-1.2519261430794666e-05,Decreases recommendation score,1.2519261430794666e-05
+categorical__district_Sonitpur,0.0,1.2511904062431101e-05,Increases recommendation score,1.2511904062431101e-05
+categorical__category_Spiritual,0.0,1.2407241119925013e-05,Increases recommendation score,1.2407241119925013e-05
+categorical__district_Rayagada,0.0,1.228619034830685e-05,Increases recommendation score,1.228619034830685e-05
+categorical__district_Nadia,0.0,-1.2193283401594201e-05,Decreases recommendation score,1.2193283401594201e-05
+categorical__district_Purba Medinipur,0.0,1.2040185231710151e-05,Increases recommendation score,1.2040185231710151e-05
+categorical__category_Culture/Food,0.0,1.1947582040035878e-05,Increases recommendation score,1.1947582040035878e-05
+categorical__district_Aizawl,0.0,1.1860779816293928e-05,Increases recommendation score,1.1860779816293928e-05
+categorical__district_Niwari,0.0,-1.1830423808899521e-05,Decreases recommendation score,1.1830423808899521e-05
+categorical__district_Ranchi,0.0,-1.1807961074650965e-05,Decreases recommendation score,1.1807961074650965e-05
+categorical__district_Dharmapuri,0.0,-1.1753243214321364e-05,Decreases recommendation score,1.1753243214321364e-05
+categorical__district_Seoni,0.0,-1.1681775289056558e-05,Decreases recommendation score,1.1681775289056558e-05
+categorical__district_Raigad,0.0,-1.166535126137031e-05,Decreases recommendation score,1.166535126137031e-05
+categorical__district_Bengaluru Rural,0.0,1.1546603079424598e-05,Increases recommendation score,1.1546603079424598e-05
+categorical__district_Thiruvananthapuram,0.0,1.1498101477385372e-05,Increases recommendation score,1.1498101477385372e-05
+categorical__crowd_level_66,0.0,1.145966909237472e-05,Increases recommendation score,1.145966909237472e-05
+categorical__district_Chengalpattu,0.0,1.1366222459840607e-05,Increases recommendation score,1.1366222459840607e-05
+categorical__district_Hazaribagh,0.0,1.1331093346973974e-05,Increases recommendation score,1.1331093346973974e-05
+categorical__category_Archaeology/Heritage,0.0,-1.1256458291013092e-05,Decreases recommendation score,1.1256458291013092e-05
+categorical__district_Sivaganga,0.0,-1.1170886123526335e-05,Decreases recommendation score,1.1170886123526335e-05
+categorical__state_Tripura,0.0,1.1157448172905575e-05,Increases recommendation score,1.1157448172905575e-05
+categorical__district_Pali,0.0,-1.1107495372386354e-05,Decreases recommendation score,1.1107495372386354e-05
+categorical__district_Seraikela Kharsawan,0.0,1.1066258328854675e-05,Increases recommendation score,1.1066258328854675e-05
+categorical__district_Ashoknagar,0.0,1.0942091266440795e-05,Increases recommendation score,1.0942091266440795e-05
+categorical__district_North Tripura,0.0,1.0857937583295312e-05,Increases recommendation score,1.0857937583295312e-05
+categorical__district_Rajnandgaon,0.0,-1.0768530956270052e-05,Decreases recommendation score,1.0768530956270052e-05
+categorical__district_Kasaragod,0.0,-1.069479694831576e-05,Decreases recommendation score,1.069479694831576e-05
+categorical__district_Sri Sathya Sai,0.0,-1.0537323598137379e-05,Decreases recommendation score,1.0537323598137379e-05
+categorical__district_Idukki,0.0,-1.0297330043837109e-05,Decreases recommendation score,1.0297330043837109e-05
+categorical__district_Sahibganj,0.0,1.008879156658155e-05,Increases recommendation score,1.008879156658155e-05
+categorical__district_Morbi,0.0,9.802870898267265e-06,Increases recommendation score,9.802870898267265e-06
+categorical__district_Ariyalur,0.0,-9.554105551858222e-06,Decreases recommendation score,9.554105551858222e-06
+categorical__district_Nandyal,0.0,9.540237759064857e-06,Increases recommendation score,9.540237759064857e-06
+categorical__district_Jangaon,0.0,9.537639233405517e-06,Increases recommendation score,9.537639233405517e-06
+categorical__category_Birdwatching/Wildlife,0.0,9.525946697218754e-06,Increases recommendation score,9.525946697218754e-06
+categorical__district_West Tripura,0.0,-9.514392997140819e-06,Decreases recommendation score,9.514392997140819e-06
+categorical__category_Culture/Heritage,0.0,-9.486541566784867e-06,Decreases recommendation score,9.486541566784867e-06
+categorical__category_Heritage/Wildlife,0.0,9.22042040317085e-06,Increases recommendation score,9.22042040317085e-06
+categorical__district_Cuttack,0.0,-9.034361293636103e-06,Decreases recommendation score,9.034361293636103e-06
+categorical__district_Chitradurga,0.0,8.942133642033966e-06,Increases recommendation score,8.942133642033966e-06
+categorical__district_Thrissur,0.0,8.5259701801586e-06,Increases recommendation score,8.5259701801586e-06
+categorical__district_Ahmedabad,0.0,8.37355528378023e-06,Increases recommendation score,8.37355528378023e-06
+categorical__district_West Jaintia Hills,0.0,8.370691775633484e-06,Increases recommendation score,8.370691775633484e-06
+categorical__crowd_level_60,0.0,8.272318508944701e-06,Increases recommendation score,8.272318508944701e-06
+categorical__district_Coimbatore,0.0,7.911532186148976e-06,Increases recommendation score,7.911532186148976e-06
+categorical__district_Ahmednagar,0.0,7.78056226117068e-06,Increases recommendation score,7.78056226117068e-06
+categorical__district_Jagtial,0.0,7.73752996957411e-06,Increases recommendation score,7.73752996957411e-06
+categorical__district_South 24 Parganas,0.0,7.624789099473007e-06,Increases recommendation score,7.624789099473007e-06
+categorical__district_Kandhamal,0.0,7.487218251301368e-06,Increases recommendation score,7.487218251301368e-06
+categorical__district_Kolhapur,0.0,-7.331499372827369e-06,Decreases recommendation score,7.331499372827369e-06
+categorical__category_Lakes/Culture,0.0,7.072413660363941e-06,Increases recommendation score,7.072413660363941e-06
+categorical__district_Morigaon,0.0,7.029310521206448e-06,Increases recommendation score,7.029310521206448e-06
+categorical__category_Tribal/Culture/Nature,0.0,-7.009101396822545e-06,Decreases recommendation score,7.009101396822545e-06
+categorical__district_Bankura,0.0,-6.945644015922068e-06,Decreases recommendation score,6.945644015922068e-06
+categorical__crowd_level_82,0.0,-6.757167646628279e-06,Decreases recommendation score,6.757167646628279e-06
+categorical__district_Bhilai,0.0,6.6205798278408085e-06,Increases recommendation score,6.6205798278408085e-06
+categorical__crowd_level_37,0.0,-6.614220848481587e-06,Decreases recommendation score,6.614220848481587e-06
+categorical__crowd_level_64,0.0,-6.417897520316317e-06,Decreases recommendation score,6.417897520316317e-06
+categorical__category_Fort/Heritage,0.0,6.31534542651617e-06,Increases recommendation score,6.31534542651617e-06
+categorical__district_Bhopal,0.0,6.2736472248354995e-06,Increases recommendation score,6.2736472248354995e-06
+categorical__category_Art/Culture,0.0,-6.217969044078587e-06,Decreases recommendation score,6.217969044078587e-06
+categorical__district_Khandwa,0.0,5.963495071692348e-06,Increases recommendation score,5.963495071692348e-06
+categorical__district_Virudhunagar,0.0,5.8909380701797345e-06,Increases recommendation score,5.8909380701797345e-06
+categorical__district_Hyderabad,0.0,5.829041750092588e-06,Increases recommendation score,5.829041750092588e-06
+categorical__district_Mamit,0.0,-5.769299208327445e-06,Decreases recommendation score,5.769299208327445e-06
+categorical__district_Jaipur,0.0,-5.7485292858799625e-06,Decreases recommendation score,5.7485292858799625e-06
+categorical__district_YSR Kadapa,0.0,-5.54239779258007e-06,Decreases recommendation score,5.54239779258007e-06
+categorical__district_Rajanna Sircilla,0.0,5.267543800809681e-06,Increases recommendation score,5.267543800809681e-06
+categorical__district_Kollam,0.0,-5.194067174888026e-06,Decreases recommendation score,5.194067174888026e-06
+categorical__district_Kohima,0.0,-5.166225988060484e-06,Decreases recommendation score,5.166225988060484e-06
+categorical__district_Darjeeling,0.0,5.004149635477506e-06,Increases recommendation score,5.004149635477506e-06
+categorical__district_Khunti,0.0,4.795309819748779e-06,Increases recommendation score,4.795309819748779e-06
+categorical__district_Sepahijala,0.0,4.727014292715053e-06,Increases recommendation score,4.727014292715053e-06
+categorical__district_Baloda Bazar,0.0,-4.717176985453395e-06,Decreases recommendation score,4.717176985453395e-06
+categorical__district_Komaram Bheem Asifabad,0.0,-4.6647476691086265e-06,Decreases recommendation score,4.6647476691086265e-06
+categorical__district_Alipurduar,0.0,4.563457132981325e-06,Increases recommendation score,4.563457132981325e-06
+categorical__condition_Pleasant,0.0,-4.511441997875215e-06,Decreases recommendation score,4.511441997875215e-06
+categorical__district_Madurai,0.0,-4.322070784689413e-06,Decreases recommendation score,4.322070784689413e-06
+categorical__mode_Car+Ferry,0.0,-4.263265840067705e-06,Decreases recommendation score,4.263265840067705e-06
+categorical__district_Tirupathur,0.0,4.254712880797881e-06,Increases recommendation score,4.254712880797881e-06
+categorical__district_Mon,0.0,-4.170900120230273e-06,Decreases recommendation score,4.170900120230273e-06
+categorical__district_Ujjain,0.0,4.152365304614656e-06,Increases recommendation score,4.152365304614656e-06
+categorical__district_Dhar,0.0,4.103479413909702e-06,Increases recommendation score,4.103479413909702e-06
+categorical__district_Majuli,0.0,3.9396199396432715e-06,Increases recommendation score,3.9396199396432715e-06
+categorical__category_Beach/Nature,0.0,3.8879133963507135e-06,Increases recommendation score,3.8879133963507135e-06
+categorical__category_Temple/Desert,0.0,-3.874896465502604e-06,Decreases recommendation score,3.874896465502604e-06
+categorical__district_Namakkal,0.0,-3.8069347939013136e-06,Decreases recommendation score,3.8069347939013136e-06
+categorical__district_Chhatrapati Sambhajinagar,0.0,3.7853767557351965e-06,Increases recommendation score,3.7853767557351965e-06
+categorical__district_Kendrapara,0.0,3.47487138876342e-06,Increases recommendation score,3.47487138876342e-06
+categorical__district_Kottayam,0.0,3.425068322149423e-06,Increases recommendation score,3.425068322149423e-06
+categorical__district_Jodhpur,0.0,3.391357614482259e-06,Increases recommendation score,3.391357614482259e-06
+categorical__district_Koppal,0.0,-3.3401660389587207e-06,Decreases recommendation score,3.3401660389587207e-06
+categorical__district_Saitual,0.0,-3.3315460185933195e-06,Decreases recommendation score,3.3315460185933195e-06
+categorical__district_Birbhum,0.0,3.216721207958559e-06,Increases recommendation score,3.216721207958559e-06
+categorical__district_Kannur,0.0,-3.1701599995499184e-06,Decreases recommendation score,3.1701599995499184e-06
+categorical__district_Bengaluru Urban,0.0,-3.053064466018472e-06,Decreases recommendation score,3.053064466018472e-06
+categorical__district_Dharwad,0.0,3.052364108878333e-06,Increases recommendation score,3.052364108878333e-06
+categorical__district_Kamrup Metropolitan,0.0,-2.93667751860803e-06,Decreases recommendation score,2.93667751860803e-06
+categorical__category_Spiritual/Culture,0.0,2.881479960636429e-06,Increases recommendation score,2.881479960636429e-06
+categorical__district_Alwar,0.0,-2.795286336026283e-06,Decreases recommendation score,2.795286336026283e-06
+categorical__category_Nature/Hill,0.0,-2.7623751377430384e-06,Decreases recommendation score,2.7623751377430384e-06
+categorical__district_Simdega,0.0,-2.7150203917207185e-06,Decreases recommendation score,2.7150203917207185e-06
+categorical__district_Burhanpur,0.0,-2.6893867976674775e-06,Decreases recommendation score,2.6893867976674775e-06
+categorical__crowd_level_45,0.0,-2.6670257775894e-06,Decreases recommendation score,2.6670257775894e-06
+categorical__category_Fort/Nature,0.0,2.631875131662289e-06,Increases recommendation score,2.631875131662289e-06
+categorical__category_Hill/Nature,0.0,-2.6145323023612322e-06,Decreases recommendation score,2.6145323023612322e-06
+categorical__crowd_level_78,0.0,-2.5791105565770736e-06,Decreases recommendation score,2.5791105565770736e-06
+categorical__district_Raichur,0.0,2.563737127074673e-06,Increases recommendation score,2.563737127074673e-06
+categorical__district_Kolar,0.0,2.557335837487427e-06,Increases recommendation score,2.557335837487427e-06
+categorical__district_Rajsamand,0.0,2.4564923954908104e-06,Increases recommendation score,2.4564923954908104e-06
+categorical__district_Bhavnagar,0.0,-2.417950989338954e-06,Decreases recommendation score,2.417950989338954e-06
+categorical__district_Perambalur,0.0,2.417375955993551e-06,Increases recommendation score,2.417375955993551e-06
+categorical__district_West Godavari,0.0,-2.3873165936245423e-06,Decreases recommendation score,2.3873165936245423e-06
+categorical__district_Kozhikode,0.0,-2.3529305688337827e-06,Decreases recommendation score,2.3529305688337827e-06
+categorical__district_Wayanad,0.0,-2.3353072500588613e-06,Decreases recommendation score,2.3353072500588613e-06
+categorical__district_Bikaner,0.0,-2.287222591214402e-06,Decreases recommendation score,2.287222591214402e-06
+categorical__best_month_Nov-Jun,0.0,-2.256501273376957e-06,Decreases recommendation score,2.256501273376957e-06
+categorical__district_Karimnagar,0.0,2.2153257423721543e-06,Increases recommendation score,2.2153257423721543e-06
+categorical__district_Satara,0.0,2.0803808687620663e-06,Increases recommendation score,2.0803808687620663e-06
+categorical__district_Pathanamthitta,0.0,-2.0766651833348105e-06,Decreases recommendation score,2.0766651833348105e-06
+categorical__crowd_level_41,0.0,2.0389898891108694e-06,Increases recommendation score,2.0389898891108694e-06
+categorical__district_Bagalkot,0.0,2.0303835214762205e-06,Increases recommendation score,2.0303835214762205e-06
+categorical__district_Pakyong,0.0,2.0107775892984277e-06,Increases recommendation score,2.0107775892984277e-06
+categorical__crowd_level_38,0.0,-1.9507816097823473e-06,Decreases recommendation score,1.9507816097823473e-06
+categorical__crowd_level_40,0.0,-1.7535109860597413e-06,Decreases recommendation score,1.7535109860597413e-06
+categorical__district_Sirohi,0.0,-1.6996878390720482e-06,Decreases recommendation score,1.6996878390720482e-06
+categorical__crowd_level_44,0.0,-1.6917072512566861e-06,Decreases recommendation score,1.6917072512566861e-06
+categorical__district_East Siang,0.0,-1.5813789974219577e-06,Decreases recommendation score,1.5813789974219577e-06
+categorical__district_Annamayya,0.0,1.558777096099003e-06,Increases recommendation score,1.558777096099003e-06
+categorical__district_Koraput,0.0,-1.4987090112394811e-06,Decreases recommendation score,1.4987090112394811e-06
+categorical__district_Narmadapuram,0.0,-1.485140456136993e-06,Decreases recommendation score,1.485140456136993e-06
+categorical__category_Spiritual/Hill,0.0,-1.3987688497358565e-06,Decreases recommendation score,1.3987688497358565e-06
+categorical__category_Family/Zoo,0.0,1.3679615138641361e-06,Increases recommendation score,1.3679615138641361e-06
+categorical__district_Phek,0.0,1.3504446486198367e-06,Increases recommendation score,1.3504446486198367e-06
+categorical__district_Chikkaballapur,0.0,-1.3487036321142249e-06,Decreases recommendation score,1.3487036321142249e-06
+categorical__crowd_level_49,0.0,1.2481026463809434e-06,Increases recommendation score,1.2481026463809434e-06
+categorical__district_Davanagere,0.0,-1.2193168192126828e-06,Decreases recommendation score,1.2193168192126828e-06
+categorical__district_Tirupati,0.0,1.210413681737788e-06,Increases recommendation score,1.210413681737788e-06
+categorical__district_Nagapattinam,0.0,1.1280310498757308e-06,Increases recommendation score,1.1280310498757308e-06
+categorical__district_Ajmer,0.0,-1.0924804496424853e-06,Decreases recommendation score,1.0924804496424853e-06
+categorical__district_Adilabad,0.0,-9.903011181788388e-07,Decreases recommendation score,9.903011181788388e-07
+categorical__district_Jogulamba Gadwal,0.0,-9.47973682024869e-07,Decreases recommendation score,9.47973682024869e-07
+categorical__category_Hill/Tribal Culture,0.0,-9.31859400069563e-07,Decreases recommendation score,9.31859400069563e-07
+categorical__district_Tiruppur,0.0,9.189286116148124e-07,Increases recommendation score,9.189286116148124e-07
+categorical__district_Murshidabad,0.0,-8.97925097712266e-07,Decreases recommendation score,8.97925097712266e-07
+categorical__district_Nagarkurnool,0.0,8.84719061981284e-07,Increases recommendation score,8.84719061981284e-07
+categorical__district_Kamareddy,0.0,8.609916373353513e-07,Increases recommendation score,8.609916373353513e-07
+categorical__district_Dima Hasao,0.0,8.343250057335608e-07,Increases recommendation score,8.343250057335608e-07
+categorical__district_Gwalior,0.0,-7.751870560755192e-07,Decreases recommendation score,7.751870560755192e-07
+categorical__district_Namchi,0.0,6.403585364339411e-07,Increases recommendation score,6.403585364339411e-07
+categorical__district_Bishnupur,0.0,6.139654713490565e-07,Increases recommendation score,6.139654713490565e-07
+categorical__district_Hanamkonda,0.0,-5.895533803199448e-07,Decreases recommendation score,5.895533803199448e-07
+categorical__district_Surguja,0.0,-5.523565160424391e-07,Decreases recommendation score,5.523565160424391e-07
+categorical__district_Senapati,0.0,4.5033367301116667e-07,Increases recommendation score,4.5033367301116667e-07
+categorical__district_Pudukkottai,0.0,3.646915834732404e-07,Increases recommendation score,3.646915834732404e-07
+categorical__category_Food/Heritage,0.0,-3.504446437110735e-07,Decreases recommendation score,3.504446437110735e-07
+categorical__district_Changlang,0.0,-3.456092983039605e-07,Decreases recommendation score,3.456092983039605e-07
+categorical__district_Lower Subansiri,0.0,3.0810074234018453e-07,Increases recommendation score,3.0810074234018453e-07
+categorical__district_Mokokchung,0.0,2.53230342796912e-07,Increases recommendation score,2.53230342796912e-07
+categorical__district_Ernakulam,0.0,1.5575752078897002e-07,Increases recommendation score,1.5575752078897002e-07
+categorical__district_Nilgiris,0.0,1.1610658872863744e-07,Increases recommendation score,1.1610658872863744e-07
+categorical__district_Chatra,0.0,1.1001656876333992e-07,Increases recommendation score,1.1001656876333992e-07
+categorical__district_Bhadradri Kothagudem,0.0,-9.124478350981007e-08,Decreases recommendation score,9.124478350981007e-08
+categorical__crowd_level_55,0.0,-8.306312449265867e-08,Decreases recommendation score,8.306312449265867e-08
+categorical__district_Mayiladuthurai,0.0,-8.144392853945821e-08,Decreases recommendation score,8.144392853945821e-08
+categorical__district_Bundi,0.0,-8.022100519219723e-08,Decreases recommendation score,8.022100519219723e-08
+categorical__crowd_level_33,0.0,6.066083338359223e-08,Increases recommendation score,6.066083338359223e-08

@@ -1,0 +1,43 @@
+{
+    "project": "Trustworthy AI Travel Planner",
+    "generated_at": "2026-11-02T23:19:32.934655",
+    "inputs": {
+        "travelers": 2,
+        "trip_days": 3,
+        "nights": 2,
+        "food_per_person_per_day": 500,
+        "misc_per_person_per_day": 300,
+        "contingency_percent": 10,
+        "persons_per_room": 2,
+        "budget": 30000
+    },
+    "hotel": {
+        "amount": 4240.0,
+        "rooms_required": 1,
+        "nightly_rate": 2120.0,
+        "rate_source": "Median rate of selected destinations",
+        "missing_rates": 0
+    },
+    "transport": {
+        "amount": 4625.0,
+        "missing_destinations": 0,
+        "imputed_destinations": 0,
+        "status": "Missing destination costs estimated using the itinerary median"
+    },
+    "entry_fees": {
+        "amount": 360.0,
+        "missing_destinations": 0,
+        "status": "All destination entry fees available"
+    },
+    "limitations": [
+        "Hotel expense uses a median estimated nightly room rate.",
+        "Room sharing is based on the configured persons per room.",
+        "Transport cost is based on dataset destination estimates, not a verified route fare.",
+        "Transport estimates may not represent the complete journey and may overlap between destinations.",
+        "Missing transport values are imputed using the itinerary median when available.",
+        "Missing entry fees are excluded and are not treated as free.",
+        "Food and miscellaneous costs are user-provided estimates.",
+        "Contingency is calculated as a percentage of base expenses.",
+        "No live hotel, transport, or attraction prices are retrieved."
+    ]
+}

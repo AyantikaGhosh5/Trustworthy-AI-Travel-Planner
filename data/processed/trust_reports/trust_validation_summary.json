@@ -1,0 +1,11 @@
+{
+    "project": "Trustworthy AI Travel Planner",
+    "generated_at": "2026-11-02T23:13:27.354990",
+    "missing_value_columns_reviewed": 65,
+    "numerical_checks_performed": 33,
+    "trust_checks_performed": 13,
+    "trust_checks_passed": 13,
+    "trust_checks_failed": 0,
+    "trust_checks_needing_review": 0,
+    "important_limitation": "Passing these checks does not prove that destination, hotel, transport, or weather information is factually accurate or live. Source verification is still required."
+}

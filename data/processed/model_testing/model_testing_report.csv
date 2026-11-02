@@ -1,0 +1,13 @@
+test_name,status,details
+Model Loading,PASS,Recommendation pipeline loaded successfully.
+Dataset Loading,PASS,Successfully loaded 6276 records and 32 columns.
+Feature Validation,PASS,All 27 training features are available in the dataset.
+Missing Feature Handling,PASS,The validation function correctly rejected an input with a missing feature.
+Prediction Generation,PASS,"Generated 6276 predictions.
+Saved to: C:\code\Trustworthy-AI-Travel-Planner\data\processed\model_testing\model_predictions.csv"
+Prediction Consistency,PASS,Repeated predictions for identical inputs produced consistent results.
+Prediction Score Boundaries,PASS,"All scores are between 0 and 100.
+Minimum score: 40.07
+Maximum score: 65.15"
+Unseen Category Handling,PASS,"Successfully tested 8 categorical columns with unseen values.
+Columns: ['state', 'district', 'best_month', 'category', 'crowd_level', 'mode', 'traffic', 'condition']"

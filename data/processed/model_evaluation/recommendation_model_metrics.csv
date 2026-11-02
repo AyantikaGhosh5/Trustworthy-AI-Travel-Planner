@@ -1,0 +1,2 @@
+Model,MAE,RMSE,R2,Train_Rows,Test_Rows,Train_Destinations,Test_Destinations
+RandomForestRegressor,0.9716025431902252,1.2434791111229486,0.9375603907371203,5016,1260,418,105
